@@ -4,3 +4,74 @@
 @media(max-width:800px){.wrap{width:88vw}.top{padding:0 6vw}.hero{gap:2vw}.portrait-area{height:470px}.portrait-frame{height:370px}.skill-grid{grid-template-columns:repeat(2,1fr)}.skill-card:nth-child(2){border-right:0}.skill-card:nth-child(3),.skill-card:nth-child(4){border-top:1px solid var(--line)}}
 @media(max-width:620px){.top{height:68px}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#0d111a;padding:22px 7vw;flex-direction:column;border-bottom:1px solid var(--line)}.nav.open{display:flex}.top-cta{display:none}.menu{display:block}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:65px}.hero h1{font-size:clamp(70px,18vw,105px)}.hero-desc{font-size:13px}.portrait-area{height:440px;margin-top:25px}.portrait-frame{height:360px;width:78%}.orbit{width:350px;height:180px}.orbit.two{width:300px;height:420px}.scroll{left:6vw}.section{padding:80px 0}.two-col{grid-template-columns:1fr;gap:30px}.display{font-size:53px}.facts{gap:8px}.facts strong{font-size:9px}.skill-card{min-height:180px;padding:17px}.project-preview{grid-template-columns:1fr}.project-art{min-height:240px}.project-text{padding:27px}.detail-grid,.stats-grid{grid-template-columns:1fr}.letter-row{grid-template-columns:78px 1fr;min-height:155px}.letter{font-size:75px}.letter-content{padding:18px}.letter-content h2{font-size:17px}.letter-content p{font-size:10px}.page-hero{padding:70px 0 35px}.page-hero h1{font-size:58px}.contact-panel{padding:50px 0}.social{gap:18px;flex-wrap:wrap}.footer{padding:24px 6vw}.glow{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* ===== ADVANCED TEXT ANIMATIONS ===== */
+
+/* 1. Gradient shimmer text */
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #c7f36b,
+    #ffffff,
+    #c7f36b
+  );
+  background-size: 200% auto;
+  color: transparent;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: gradientShimmer 4s linear infinite;
+}
+
+@keyframes gradientShimmer {
+  to { background-position: 200% center; }
+}
+
+/* 2. Typing cursor */
+.typing-text::after {
+  content: "|";
+  color: #c7f36b;
+  margin-left: 5px;
+  animation: blinkCursor 0.8s steps(2) infinite;
+}
+
+@keyframes blinkCursor {
+  50% { opacity: 0; }
+}
+
+/* 3. Smooth text reveal */
+.text-reveal {
+  animation: textReveal 1s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes textReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* 4. Glow text on hover */
+.glow-text {
+  transition: text-shadow .35s ease, color .35s ease;
+}
+
+.glow-text:hover {
+  color: #c7f36b;
+  text-shadow: 0 0 12px #c7f36b80,
+               0 0 30px #c7f36b40;
+}
+
+/* 5. Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .gradient-text,
+  .typing-text::after,
+  .text-reveal {
+    animation: none;
+  }
+}
