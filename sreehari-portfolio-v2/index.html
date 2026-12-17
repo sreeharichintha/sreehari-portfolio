@@ -1,0 +1,427 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080a10">
+
+    <title>Home | Sreehari Chinta</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- PROFILE IMAGE VISIBILITY FIX -->
+    <style>
+        .portrait-frame {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .portrait-frame img {
+            display: block !important;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 28%;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+
+        .portrait-frame canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="noise"></div>
+<div class="glow"></div>
+
+<header class="top">
+
+    <a class="brand" href="index.html">
+        <span class="brand-icon">S</span>
+        <span>SREEHARI<b>.</b></span>
+    </a>
+
+    <nav class="nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a class="top-cta" href="contact.html">
+        Let's connect <span>↗</span>
+    </a>
+
+    <button class="menu" aria-label="Open navigation" aria-expanded="false">
+        ☰
+    </button>
+
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero wrap" id="home">
+
+        <div class="hero-copy">
+
+            <div class="eyebrow">
+                <span class="dot"></span>
+                COMPUTER SCIENCE & ENGINEERING
+                <span>·</span>
+                INDIA
+            </div>
+
+            <p class="kicker">HELLO, WORLD. I'M</p>
+
+            <h1>
+                Sreehari<br>
+                <span>Chinta.</span>
+            </h1>
+
+            <p class="hero-desc">
+                A curious Computer Science student who enjoys
+                turning ideas into practical digital experiences
+                — one line of code at a time.
+            </p>
+
+            <div class="actions">
+                <a class="btn" href="projects.html">
+                    Explore projects <span>↘</span>
+                </a>
+
+                <a class="link" href="about.html">
+                    Get to know me <span>↗</span>
+                </a>
+            </div>
+
+            <div class="meta">
+                <span>SRIT · B.TECH CSE</span>
+                <span>EXPECTED 2028</span>
+                <span>ALWAYS LEARNING</span>
+            </div>
+
+        </div>
+
+        <!-- PROFILE IMAGE -->
+        <div class="portrait-area">
+
+            <div class="orbit"></div>
+            <div class="orbit two"></div>
+
+            <div class="portrait-frame">
+
+                <img
+                    id="profilePhoto"
+                    src="./assets/profile.webp"
+                    alt="Sreehari Chinta portrait"
+                    loading="eager"
+                    style="display:block;opacity:1;"
+                >
+
+                <canvas
+                    id="pixelCanvas"
+                    aria-hidden="true">
+                </canvas>
+
+            </div>
+
+            <span class="portrait-note note-top">
+                01 / IDENTITY — PIXEL REASSEMBLY
+            </span>
+
+            <span class="portrait-note note-bottom">
+                ✳ MADE OF CURIOSITY & CODE
+            </span>
+
+            <span class="float-tag float-one">
+                {"mindset":"build"}
+            </span>
+
+            <span class="float-tag float-two">
+                2026 → 2028
+            </span>
+
+        </div>
+
+        <div class="scroll">
+            <span>↓</span> SCROLL TO EXPLORE
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section dark-band">
+
+        <div class="wrap">
+
+            <div class="section-head">
+                <span class="section-no">01 / ABOUT</span>
+                <span class="rule"></span>
+                <span class="section-caption">
+                    THE PERSON BEHIND THE PIXELS
+                </span>
+            </div>
+
+            <div class="two-col reveal">
+
+                <h2 class="display">
+                    Curious mind.<br>
+                    <em>Builder's mindset.</em>
+                </h2>
+
+                <div>
+
+                    <p class="copy">
+                        I'm Sreehari Chinta, a B.Tech Computer Science
+                        student at Srinivasa Ramanujan Institute of
+                        Technology. I'm focused on improving my
+                        programming fundamentals, exploring development,
+                        and creating useful projects.
+                    </p>
+
+                    <div class="facts">
+
+                        <div>
+                            <small>EDUCATION</small>
+                            <strong>B.Tech CSE</strong>
+                        </div>
+
+                        <div>
+                            <small>INSTITUTE</small>
+                            <strong>SRIT</strong>
+                        </div>
+
+                        <div>
+                            <small>GRADUATION</small>
+                            <strong>2028</strong>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        <a class="link" href="about.html">
+                            More about me ↗
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section wrap">
+
+        <div class="section-head">
+            <span class="section-no">02 / TOOLKIT</span>
+            <span class="rule"></span>
+            <span class="section-caption">
+                SKILLS WITH THEIR OWN SPACE
+            </span>
+        </div>
+
+        <div class="two-col" style="margin-bottom:38px">
+
+            <h2 class="display">
+                Learning by<br>
+                <em>building things.</em>
+            </h2>
+
+            <p class="copy">
+                Open each skill to explore the topics I'm studying
+                and practicing. Progress levels can be updated
+                as I complete more work.
+            </p>
+
+        </div>
+
+        <div class="skill-grid reveal">
+
+            <a class="skill-card" href="skill-c.html">
+
+                <span class="skill-num">01 / LANGUAGE</span>
+
+                <div class="skill-glyph">C</div>
+
+                <h3>C Programming</h3>
+
+                <p>Logic, syntax & fundamentals</p>
+
+                <span class="open">OPEN SKILL PAGE ↗</span>
+
+            </a>
+
+
+            <a class="skill-card" href="skill-python.html">
+
+                <span class="skill-num">02 / LANGUAGE</span>
+
+                <div class="skill-glyph" style="color:var(--orange)">
+                    Py
+                </div>
+
+                <h3>Python</h3>
+
+                <p>Problem solving & scripting</p>
+
+                <span class="open">OPEN SKILL PAGE ↗</span>
+
+            </a>
+
+
+            <a class="skill-card" href="skill-web.html">
+
+                <span class="skill-num">03 / DEVELOPMENT</span>
+
+                <div class="skill-glyph" style="color:var(--blue)">
+                    ⌘
+                </div>
+
+                <h3>Web Development</h3>
+
+                <p>HTML, CSS & JavaScript</p>
+
+                <span class="open">OPEN SKILL PAGE ↗</span>
+
+            </a>
+
+
+            <a class="skill-card" href="skill-data.html">
+
+                <span class="skill-num">04 / DATA TOOLS</span>
+
+                <div class="skill-glyph" style="color:#d7a5ff">
+                    ▦
+                </div>
+
+                <h3>Data & Tools</h3>
+
+                <p>NumPy, Pandas & Git</p>
+
+                <span class="open">OPEN SKILL PAGE ↗</span>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section dark-band">
+
+        <div class="wrap">
+
+            <div class="section-head">
+                <span class="section-no">03 / PROJECTS</span>
+                <span class="rule"></span>
+                <span class="section-caption">
+                    THREE IDEAS. THREE STORIES.
+                </span>
+            </div>
+
+            <div class="project-preview reveal">
+
+                <div class="project-art">
+                    <strong>
+                        GO<span style="color:var(--lime)">+</span>
+                    </strong>
+                </div>
+
+                <div class="project-text">
+
+                    <span class="tag">
+                        FEATURED PROJECT / 01
+                    </span>
+
+                    <h3>CHARDHO GO+</h3>
+
+                    <p>
+                        A ride-booking platform project exploring
+                        rider and driver flows, booking management,
+                        location tracking and distance-based
+                        fare estimation.
+                    </p>
+
+                    <div class="chips">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Supabase</span>
+                        <span>Maps</span>
+                    </div>
+
+                    <p>
+                        <a class="link" href="projects.html">
+                            Explore all projects ↗
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section wrap">
+
+        <div class="contact-panel reveal">
+
+            <span class="tag">
+                HAVE AN IDEA OR OPPORTUNITY?
+            </span>
+
+            <h2>
+                Let's make<br>
+                <em>something matter.</em>
+            </h2>
+
+            <a class="btn" href="contact.html">
+                Contact me <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a class="brand" href="index.html">
+        <span class="brand-icon">S</span>
+        <span>SREEHARI<b>.</b></span>
+    </a>
+
+    <span>BUILT WITH CURIOSITY & CODE</span>
+
+    <span>© 2026 SREEHARI CHINTA</span>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="./script.js"></script>
+
+</body>
+</html>
